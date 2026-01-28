@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm[toml]>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ollama-code-cli"
+version = "0.1.0"
+description = "A powerful command-line interface for interacting with Ollama models for coding tasks."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Ollama Code CLI Team", email = ""}]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+requires-python = ">=3.8"
+dependencies = [
+    "ollama>=0.1.0",
+    "click>=8.0.0",
+    "rich>=12.0.0",
+    "pygments>=2.11.0",
+    "GitPython>=3.1.0",
+    "prompt-toolkit>=3.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=6.0",
+    "black",
+    "flake8",
+    "mypy",
+]
+
+[project.scripts]
+ollama-code = "ollama_code_cli.cli:main"
+ocode = "ollama_code_cli.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yourusername/ollama-code-cli"
+Repository = "https://github.com/yourusername/ollama-code-cli"
+Issues = "https://github.com/yourusername/ollama-code-cli/issues"

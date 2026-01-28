@@ -1,0 +1,1 @@
+"""Ollama Code CLI - A powerful command-line interface for interacting with Ollama models for coding tasks."""
